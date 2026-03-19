@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+/* Page Background */
+
+body{
+background:#f7fafc;
+font-family: Inter, sans-serif;
+color:#1f2937;
+}
+
+/* Section spacing */
+
+.section{
+margin-top:24px;
+}
+
+/* Common Card */
+
+.card{
+background:white;
+border-radius:8px;
+border:1px solid #E5E7EB;
+}
+
+/* Product Card */
+
+.product-card{
+background:white;
+border-radius:8px;
+padding:12px;
+transition:all .2s;
+}
+
+.product-card:hover{
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Images */
+
+img{
+max-width:100%;
+display:block;
+}
+
+/* Buttons */
+
+button{
+cursor:pointer;
+}
+
+a{
+text-decoration:none;
+color:inherit;
+}
+
+*{
+-webkit-font-smoothing: antialiased;
+-moz-osx-font-smoothing: grayscale;
+}
+
